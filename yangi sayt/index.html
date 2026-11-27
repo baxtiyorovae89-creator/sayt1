@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f5f7fb">
+  <title>Bilim — O‘quvchi kabineti</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="stylee.css">
+</head>
+<body>
+  <main class="login-screen" id="loginScreen">
+    <section class="login-art" aria-label="Bilim platformasi haqida">
+      <a class="brand brand-light" href="#" aria-label="Bilim bosh sahifasi">
+        <span class="brand-mark">b</span><span>bilim<span class="brand-dot">.</span></span>
+      </a>
+      <div class="art-copy">
+        <div class="art-kicker"><span class="sparkle">✦</span> BILIM OLISH — KELAJAKKA QADAM</div>
+        <h1>Har bir yutuq<br>katta <span>orzulardan</span><br>boshlanadi.</h1>
+        <p>Baholaringiz, dars jadvalingiz va yutuqlaringiz — hammasi bir joyda.</p>
+        <div class="art-stats">
+          <div class="stat-avatars"><span>👩🏻</span><span>👦🏻</span><span>👩🏽</span><b>+2k</b></div>
+          <div><strong>2 400+</strong><small>faol o‘quvchilar</small></div>
+        </div>
+      </div>
+      <div class="floating-note"><span class="note-icon">✦</span><div><b>Ajoyib natija!</b><small>Matematika · 5 baho</small></div><span class="note-check">✓</span></div>
+      <div class="art-decoration decor-one"></div><div class="art-decoration decor-two"></div>
+      <div class="art-footer">© 2025 Bilim ta’lim platformasi</div>
+    </section>
+    <section class="login-panel">
+      <div class="login-top"><span>O‘quvchi kabineti</span><a href="#help">Yordam kerakmi?</a></div>
+      <div class="login-form-wrap">
+        <div class="mobile-brand"><span class="brand-mark">b</span> bilim<span class="brand-dot">.</span></div>
+        <div class="welcome-icon">👋</div>
+        <p class="eyebrow">XUSH KELIBSIZ</p>
+        <h2>Hisobingizga kiring</h2>
+        <p class="login-intro">Davom etish uchun login va parolingizni kiriting.</p>
+        <form id="loginForm">
+          <label for="username">Login</label>
+          <div class="input-wrap"><span class="input-icon">♙</span><input id="username" name="username" type="text" placeholder="Login yoki telefon raqam" autocomplete="username" required></div>
+          <div class="label-row"><label for="password">Parol</label><a href="#help" id="forgotLink">Parolni unutdingizmi?</a></div>
+          <div class="input-wrap"><span class="input-icon">♧</span><input id="password" name="password" type="password" placeholder="Parolingizni kiriting" autocomplete="current-password" required><button class="password-toggle" id="togglePassword" type="button" aria-label="Parolni ko‘rsatish">◉</button></div>
+          <p class="form-error" id="formError" role="alert"></p>
+          <button class="login-button" type="submit">Kirish <span>→</span></button>
+        </form>
+        <div class="demo-hint"><span class="hint-icon">ⓘ</span><span>Sinab ko‘rish uchun istalgan login va parolni kiriting.</span></div>
+        <div class="login-bottom">Hisobingiz yo‘qmi? <a href="#help">Maktab administratoriga murojaat qiling</a></div>
+      </div>
+      <div class="panel-footer"><span>Maxfiylik siyosati</span><span>·</span><span>Foydalanish shartlari</span></div>
+    </section>
+  </main>
+
+  <div class="app-shell hidden" id="appShell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand brand-dark" href="#" data-page="overview"><span class="brand-mark">b</span><span>bilim<span class="brand-dot">.</span></span></a>
+      <div class="school-switch"><span class="school-icon">✳</span><span><b>45-maktab</b><small>Toshkent shahri</small></span><span class="switch-chevron">⌄</span></div>
+      <p class="nav-caption">ASOSIY</p>
+      <nav class="main-nav" aria-label="Asosiy menyu">
+        <button class="nav-item active" data-page="overview"><span class="nav-icon">▦</span>Umumiy ko‘rinish</button>
+        <button class="nav-item" data-page="grades"><span class="nav-icon">▤</span>Baholar<span class="nav-count">4</span></button>
+        <button class="nav-item" data-page="schedule"><span class="nav-icon">▣</span>Dars jadvali</button>
+        <button class="nav-item" data-page="rating"><span class="nav-icon">♧</span>Sinf reytingi</button>
+      </nav>
+      <p class="nav-caption tools-caption">BOSHQA</p>
+      <nav class="main-nav" aria-label="Qo‘shimcha menyu">
+        <button class="nav-item" data-page="attendance"><span class="nav-icon">◷</span>Davomat</button>
+        <button class="nav-item" data-page="messages"><span class="nav-icon">▱</span>Xabarlar<span class="unread-dot"></span></button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="help-card"><span class="help-spark">✦</span><b>Yordam kerakmi?</b><p>Savolingiz bo‘lsa, bizga yozing.</p><button id="supportButton">Yordam markazi <span>↗</span></button></div>
+        <button class="profile-card" id="profileButton"><span class="avatar">MA</span><span class="profile-name"><b>Malika Axmedova</b><small>8-«A» sinf o‘quvchisi</small></span><span class="profile-menu">···</span></button>
+      </div>
+    </aside>
+
+    <section class="main-area">
+      <header class="topbar">
+        <button class="mobile-menu" id="mobileMenu" aria-label="Menyuni ochish">☰</button>
+        <div class="breadcrumbs">Kabinet <span>/</span> <b id="breadcrumbCurrent">Umumiy ko‘rinish</b></div>
+        <div class="topbar-actions"><div class="term-select"><span class="term-dot"></span> 2024–2025 o‘quv yili <span>⌄</span></div><button class="icon-button notification-button" aria-label="Bildirishnomalar">♧<i></i></button><span class="top-avatar">MA</span></div>
+      </header>
+      <main class="content" id="pageContent"></main>
+      <footer class="app-footer"><span>© 2025 Bilim platformasi</span><span>Yordam <b>·</b> Maxfiylik</span></footer>
+    </section>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
